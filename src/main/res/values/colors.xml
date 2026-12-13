@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_bg">#0A1128</color>
+    <color name="navy_surface">#121C3D</color>
+    <color name="navy_surface_alt">#1A2650</color>
+    <color name="blue_container">#1E3F8C</color>
+    <color name="electric_blue">#2F80FF</color>
+    <color name="electric_blue_dark">#1C5BD8</color>
+    <color name="electric_blue_light">#6FA8FF</color>
+    <color name="outline_blue">#34457A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9AA7C7</color>
+    <color name="income_green">#2ECC71</color>
+    <color name="expense_red">#FF5C6C</color>
+    <color name="white">#FFFFFF</color>
+</resources>
